@@ -76,10 +76,10 @@ drone.take_off()
 time.sleep(2)
 
 # Speed tuning (balanced control)
-lr_speed = 20   # left/right (reduced sensitivity)
+lr_speed = 50   # left/right (reduced sensitivity)
 fb_speed = 50   # forward/backward
 ud_speed = 40   # up/down
-yaw_speed = 20  # rotation (reduced sensitivity)
+yaw_speed = 5  # rotation (reduced sensitivity)
 
 print("Controls:")
 print("W/S -> Forward/Backward")
